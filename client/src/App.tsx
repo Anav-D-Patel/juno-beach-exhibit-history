@@ -5,7 +5,8 @@ import { Route, Switch } from "wouter";
 import ErrorBoundary from "./components/ErrorBoundary";
 import { ThemeProvider } from "./contexts/ThemeContext";
 import Landing from "./pages/Landing";
-import ExhibitEnhanced from "./pages/ExhibitEnhanced";
+import Museum from "./pages/Museum";
+import ArtifactDetail from "./pages/ArtifactDetail";
 import Citations from "./pages/Citations";
 
 
@@ -13,7 +14,8 @@ function Router() {
   return (
     <Switch>
       <Route path={"\\"} component={Landing} />
-      <Route path="/exhibit" component={ExhibitEnhanced} />
+      <Route path="/museum" component={Museum} />
+      <Route path="/artifact/:id" component={ArtifactDetail} />
       <Route path={"/citations"} component={Citations} />
       <Route path={"/404"} component={NotFound} />
       {/* Final fallback route */}

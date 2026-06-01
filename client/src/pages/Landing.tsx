@@ -31,11 +31,11 @@ export default function Landing() {
           </p>
           
           <Button
-            onClick={() => setLocation('/exhibit')}
+            onClick={() => setLocation('/museum')}
             size="lg"
             className="gap-3 text-base"
           >
-            Enter the Exhibit
+            Enter the Museum
             <ArrowRight className="w-5 h-5" />
           </Button>
         </div>
@@ -121,11 +121,11 @@ export default function Landing() {
             Navigate through 20 interactive slides featuring primary sources, historical analysis, and archival documents. Use arrow keys or buttons to navigate.
           </p>
           <Button
-            onClick={() => setLocation('/exhibit')}
+            onClick={() => setLocation('/museum')}
             size="lg"
             className="gap-2"
           >
-            Start the Exhibit
+            Explore the Museum
             <ArrowRight className="w-5 h-5" />
           </Button>
         </div>
