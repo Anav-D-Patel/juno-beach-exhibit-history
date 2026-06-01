@@ -100,6 +100,24 @@ export const artifactCollections: ExhibitCollection[] = [
           '106 D-Day casualties',
           'Forced to remain on beach for one hour under fire'
         ]
+      },
+      {
+        id: 'north-shore-001',
+        title: 'North Shore Regiment',
+        type: 'photo',
+        category: 'Military Units',
+        description: 'New Brunswick regiment that landed at Juno Beach',
+        caption: 'The North Shore Regiment advancing from the beach',
+        citation: 'National Archives of Canada, War Department photographs',
+        date: 'June 6, 1944',
+        tags: ['North Shore', 'New Brunswick', 'infantry', 'landing'],
+        historicalContext: 'The North Shore Regiment was a New Brunswick unit that landed as part of the 8th Infantry Brigade. They played a crucial role in establishing the beachhead and advancing inland.',
+        keyFacts: [
+          'Landed with 650 men',
+          '97 D-Day casualties',
+          'Established defensive positions',
+          'Advanced 4 km inland by evening'
+        ]
       }
     ]
   },
@@ -142,6 +160,24 @@ export const artifactCollections: ExhibitCollection[] = [
           'German defenses understaffed in many sectors',
           'Quickly overwhelmed by Canadian assault',
           'Many positions silenced by artillery'
+        ]
+      },
+      {
+        id: 'bunker-001',
+        title: 'German Concrete Bunker',
+        type: 'photo',
+        category: 'German Defenses',
+        description: 'Reinforced concrete bunker used for machine-gun defense',
+        caption: 'German bunkers were constructed with thick concrete walls and multiple firing positions',
+        citation: 'National Archives of Canada, War Department photographs',
+        date: 'June 1944',
+        tags: ['bunker', 'concrete', 'machine-gun', 'fortification'],
+        historicalContext: 'German bunkers along Juno Beach were designed to provide overlapping fields of fire. Many were destroyed by Canadian artillery before the assault began.',
+        keyFacts: [
+          'Concrete walls up to 2 meters thick',
+          'Multiple firing positions',
+          'Destroyed by artillery bombardment',
+          'Some still visible today'
         ]
       }
     ]
@@ -187,6 +223,42 @@ export const artifactCollections: ExhibitCollection[] = [
           'Rough seas caused seasickness',
           'Soldiers packed in crowded conditions'
         ]
+      },
+      {
+        id: 'rifle-001',
+        title: 'Lee-Enfield Rifle',
+        type: 'artifact',
+        category: 'Equipment',
+        description: 'Standard-issue rifle for Canadian soldiers',
+        caption: 'The Lee-Enfield was the primary rifle used by Canadian forces on D-Day',
+        citation: 'Canadian War Museum, Equipment Collection',
+        date: '1944',
+        tags: ['rifle', 'Lee-Enfield', 'infantry', 'weapon'],
+        historicalContext: 'The Lee-Enfield was a reliable and accurate rifle that had served the British Commonwealth since 1895. Canadian soldiers relied on this weapon throughout the war.',
+        keyFacts: [
+          'Accurate up to 600 meters',
+          'Magazine-fed bolt-action rifle',
+          'Reliable in all weather conditions',
+          'Produced in Canada during WWII'
+        ]
+      },
+      {
+        id: 'grenade-001',
+        title: 'Mills Bomb Hand Grenade',
+        type: 'artifact',
+        category: 'Equipment',
+        description: 'Standard hand grenade used by Canadian forces',
+        caption: 'Hand grenades were essential for clearing enemy positions',
+        citation: 'Canadian War Museum, Weapons Collection',
+        date: '1944',
+        tags: ['grenade', 'Mills bomb', 'weapon', 'explosive'],
+        historicalContext: 'The Mills bomb was a reliable hand grenade that had been in service since WWI. It was widely used by Canadian forces to clear German positions on Juno Beach.',
+        keyFacts: [
+          'Effective range: 30-40 meters',
+          'Detonation time: 4-5 seconds',
+          'Used to clear bunkers',
+          'Standard issue to all soldiers'
+        ]
       }
     ]
   },
@@ -231,6 +303,24 @@ export const artifactCollections: ExhibitCollection[] = [
           'Many lost family members',
           'Beginning of France\'s liberation'
         ]
+      },
+      {
+        id: 'diary-001',
+        title: 'Soldier\'s Diary Entry',
+        type: 'document',
+        category: 'Personal Accounts',
+        description: 'Handwritten diary entry from June 6, 1944',
+        caption: 'Personal accounts of the invasion from soldiers\' diaries',
+        citation: 'Library and Archives Canada, Personal Papers Collection',
+        date: 'June 6, 1944',
+        tags: ['diary', 'personal', 'account', 'D-Day'],
+        historicalContext: 'Soldiers kept diaries to record their experiences during the war. These personal accounts provide invaluable insights into what soldiers experienced on D-Day.',
+        keyFacts: [
+          'Written in real-time during invasion',
+          'Describe fear, courage, and camaraderie',
+          'Important historical documents',
+          'Preserved in national archives'
+        ]
       }
     ]
   },
@@ -255,6 +345,42 @@ export const artifactCollections: ExhibitCollection[] = [
           'Encouraged recruitment and war bonds',
           'Distributed widely in newspapers',
           'Essential to maintaining public support'
+        ]
+      },
+      {
+        id: 'war-bonds-001',
+        title: 'War Bonds Advertisement',
+        type: 'poster',
+        category: 'Home Front',
+        description: 'Advertisement for Canadian war bonds',
+        caption: 'War bonds were sold to Canadian citizens to finance the war effort',
+        citation: 'Library and Archives Canada, War Finance Collection',
+        date: '1944',
+        tags: ['war bonds', 'financing', 'home front', 'advertisement'],
+        historicalContext: 'War bonds were a crucial source of funding for the Canadian war effort. Citizens were encouraged to invest in bonds to support the troops.',
+        keyFacts: [
+          'Raised billions of dollars',
+          'Patriotic duty to buy bonds',
+          'Guaranteed return after war',
+          'Widespread advertising campaigns'
+        ]
+      },
+      {
+        id: 'newspaper-001',
+        title: 'D-Day Newspaper Headlines',
+        type: 'document',
+        category: 'Home Front',
+        description: 'Canadian newspaper headlines from June 6, 1944',
+        caption: 'Newspapers reported the invasion to Canadians on the home front',
+        citation: 'Library and Archives Canada, Newspaper Collection',
+        date: 'June 6, 1944',
+        tags: ['newspaper', 'headlines', 'D-Day', 'media'],
+        historicalContext: 'Canadians learned about the invasion through newspapers and radio broadcasts. The news was met with hope, anxiety, and pride in Canadian forces.',
+        keyFacts: [
+          'Front-page headlines across Canada',
+          'Radio broadcasts reached millions',
+          'Canadians gathered to hear news',
+          'Celebrations and prayers throughout country'
         ]
       }
     ]
@@ -298,6 +424,42 @@ export const artifactCollections: ExhibitCollection[] = [
           'Located in Courseulles-sur-Mer, France',
           'Preserves memory of 45,000 Canadians',
           'Museum, memorial, and educational institution'
+        ]
+      },
+      {
+        id: 'cemetery-001',
+        title: 'Canadian War Cemetery',
+        type: 'photo',
+        category: 'Aftermath',
+        description: 'Normandy American Cemetery with Canadian graves',
+        caption: 'Thousands of Canadian soldiers are buried in cemeteries across Normandy',
+        citation: 'National Archives of Canada, War Graves Collection',
+        date: 'Modern',
+        tags: ['cemetery', 'graves', 'remembrance', 'memorial'],
+        historicalContext: 'Canadian soldiers who died on D-Day and during the Battle of Normandy are buried in cemeteries across France. These graves serve as permanent memorials to their sacrifice.',
+        keyFacts: [
+          'Over 2,000 Canadians buried in Normandy',
+          'Maintained by Commonwealth War Graves Commission',
+          'Visited by thousands annually',
+          'Symbols of sacrifice and remembrance'
+        ]
+      },
+      {
+        id: 'monument-001',
+        title: 'Canadian D-Day Monument',
+        type: 'photo',
+        category: 'Aftermath',
+        description: 'Monument dedicated to Canadian forces at Juno Beach',
+        caption: 'Monuments honor the Canadian contribution to D-Day',
+        citation: 'Juno Beach Centre Archives',
+        date: 'Modern',
+        tags: ['monument', 'memorial', 'Canadian', 'D-Day'],
+        historicalContext: 'Several monuments have been erected to commemorate Canadian forces on Juno Beach. These serve as permanent reminders of the sacrifice made by Canadian soldiers.',
+        keyFacts: [
+          'Multiple monuments across Juno Beach',
+          'Dedicated by Canadian government',
+          'Visited by thousands of tourists',
+          'Important pilgrimage sites for families'
         ]
       }
     ]

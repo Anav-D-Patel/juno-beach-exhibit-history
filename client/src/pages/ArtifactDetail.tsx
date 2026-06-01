@@ -105,20 +105,18 @@ export default function ArtifactDetail() {
                   <div className="text-center">
                     <div className="text-6xl mb-4">📷</div>
                     <p className="text-muted-foreground mb-4">No image uploaded yet</p>
-                    <label className="cursor-pointer">
-                      <input
-                        type="file"
-                        accept="image/*"
-                        onChange={handleImageUpload}
-                        className="hidden"
-                      />
-                      <Button asChild variant="outline">
-                        <span className="gap-2">
-                          <Upload className="w-4 h-4" />
-                          Upload Image
-                        </span>
-                      </Button>
-                    </label>
+                  <label className="cursor-pointer block">
+                    <input
+                      type="file"
+                      accept="image/*"
+                      onChange={handleImageUpload}
+                      className="hidden"
+                    />
+                    <div className="w-full px-4 py-2 border border-border rounded-sm bg-background text-foreground hover:bg-muted transition-colors flex items-center justify-center gap-2 cursor-pointer">
+                      <Upload className="w-4 h-4" />
+                      Upload Image
+                    </div>
+                  </label>
                   </div>
                 )}
               </div>
@@ -126,17 +124,17 @@ export default function ArtifactDetail() {
               {/* Upload button if image exists */}
               {displayImage && (
                 <div className="p-4 border-t border-border">
-                  <label className="cursor-pointer">
+                  <label className="cursor-pointer block">
                     <input
                       type="file"
                       accept="image/*"
                       onChange={handleImageUpload}
                       className="hidden"
                     />
-                    <Button variant="outline" className="w-full gap-2">
+                    <div className="w-full px-4 py-2 border border-border rounded-sm bg-background text-foreground hover:bg-muted transition-colors flex items-center justify-center gap-2 cursor-pointer">
                       <Upload className="w-4 h-4" />
                       Replace Image
-                    </Button>
+                    </div>
                   </label>
                 </div>
               )}
