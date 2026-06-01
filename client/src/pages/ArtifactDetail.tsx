@@ -88,17 +88,16 @@ export default function ArtifactDetail() {
                       className="w-full h-full object-cover"
                     />
                     {uploadedImage && (
-                      <Button
+                      <button
                         onClick={() => {
                           setUploadedImage(null);
                           setImagePreview(null);
                         }}
-                        size="icon"
-                        variant="outline"
-                        className="absolute top-4 right-4 bg-white/90 hover:bg-white"
+                        className="absolute top-4 right-4 p-2 bg-white/90 hover:bg-white rounded border border-border transition-colors"
+                        aria-label="Remove image"
                       >
                         <X className="w-4 h-4" />
-                      </Button>
+                      </button>
                     )}
                   </>
                 ) : (

@@ -7,6 +7,7 @@ import { ThemeProvider } from "./contexts/ThemeContext";
 import Landing from "./pages/Landing";
 import Museum from "./pages/Museum";
 import ArtifactDetail from "./pages/ArtifactDetail";
+import InteractiveMap from "./pages/InteractiveMap";
 import Citations from "./pages/Citations";
 
 
@@ -16,6 +17,7 @@ function Router() {
       <Route path={"\\"} component={Landing} />
       <Route path="/museum" component={Museum} />
       <Route path="/artifact/:id" component={ArtifactDetail} />
+      <Route path="/map" component={InteractiveMap} />
       <Route path={"/citations"} component={Citations} />
       <Route path={"/404"} component={NotFound} />
       {/* Final fallback route */}

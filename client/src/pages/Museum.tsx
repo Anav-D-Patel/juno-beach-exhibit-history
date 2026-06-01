@@ -63,6 +63,19 @@ export default function Museum() {
           </div>
         </div>
 
+        {/* Map link */}
+        <div className="mb-8 p-6 bg-primary/5 border border-primary/20 rounded-sm">
+          <div className="flex items-center justify-between">
+            <div>
+              <h3 className="font-serif text-lg font-semibold text-primary mb-1">Interactive Map</h3>
+              <p className="text-sm text-muted-foreground">Explore the 5 D-Day landing zones and unit positions at Juno Beach</p>
+            </div>
+            <Button onClick={() => setLocation('/map')} className="gap-2">
+              View Map
+            </Button>
+          </div>
+        </div>
+
         {/* Collections navigation */}
         <div className="mb-12">
           <h2 className="font-serif text-2xl font-normal text-primary mb-4">
